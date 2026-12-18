@@ -1,0 +1,6 @@
+{
+  "schemaVersion": 3,
+  "kind": "agent",
+  "name": "data-analyst-agent",
+  "modules": []
+}
